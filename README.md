@@ -1,7 +1,7 @@
 # Digital Literacy Hub 🌾
 
 > **Platform Literasi Digital untuk Masyarakat Desa**  
-> Dikembangkan sebagai aplikasi KKN — Subtema 3: Penguatan Literasi Digital dan Transformasi Teknologi Masyarakat Desa
+> Dikembangkan sebagai aplikasi KKN — Penguatan Literasi Digital dan Transformasi Teknologi Masyarakat Desa
 
 ---
 
